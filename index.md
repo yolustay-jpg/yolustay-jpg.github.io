@@ -38,3 +38,4 @@ We are in Lahore today. Soon, we will be all over Pakistan.
 
 - [Furnished apartments in Lahore](https://yolustay.com/)
 - [Yolu Stay blog](https://yolustay.com/blog)
+- [Lahore short stay checklist](./lahore-short-stay-checklist)
